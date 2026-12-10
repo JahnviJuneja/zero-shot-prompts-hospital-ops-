@@ -5,7 +5,8 @@ Five tested zero-shot prompts for hospital front-office tasks, weak vs strong, w
 **📚 Course:** Prompt Engineering, AI & ML  
 **🎓 Program:** MBA Healthcare, Chitkara Business School  
 **📅 Day:** 1  
-**👤 Author:** [Your Name]
+**👤 Author:** [Your jahnvi juneja
+]
 
 ---
 
