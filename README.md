@@ -5,7 +5,7 @@ Five tested zero-shot prompts for hospital front-office tasks, weak vs strong, w
 **📚 Course:** Prompt Engineering, AI & ML  
 **🎓 Program:** MBA Healthcare, Chitkara Business School  
 **📅 Day:** 1  
-**👤 Author:** [Your jahnvi juneja
+**👤 Author:** [ jahnvi juneja
 ]
 
 ---
@@ -28,11 +28,11 @@ For this activity, I used the **R-T-C-F-C Framework**:
 
 | No. | Task | Weak Score | Strong Score |
 |:---:|---|:---:|:---:|
-| 1 | Explain Bed Occupancy Rate to front-desk staff | [ ]/5 | [ ]/5 |
-| 2 | Summarise a NABH news paragraph | [ ]/5 | [ ]/5 |
-| 3 | Classify a patient complaint | [ ]/5 | [ ]/5 |
-| 4 | Translate a fasting instruction into Hindi or Punjabi | [ ]/5 | [ ]/5 |
-| 5 | Write an email to a TPA about a delayed claim | [ ]/5 | [ ]/5 |
+| 1 | Explain Bed Occupancy Rate to front-desk staff | [ 3]/5 | [5 ]/5 |
+| 2 | Summarise a NABH news paragraph | [4 ]/5 | [ 5]/5 |
+| 3 | Classify a patient complaint | [ 3]/5 | [5 ]/5 |
+| 4 | Translate a fasting instruction into Hindi or Punjabi | [ 2]/5 | [ 5]/5 |
+| 5 | Write an email to a TPA about a delayed claim | [ 3]/5 | [5 ]/5 |
 
 ---
 
